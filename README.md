@@ -1,60 +1,28 @@
 # 👋 Hola, soy Harold Quispe
 
 💻 Full Stack Developer  
-🚀 Enfocado en desarrollo de sistemas SaaS  
+🚀 Construyendo sistemas SaaS  
 📍 Perú  
-
----
-
-## 🧠 Sobre mí
-Soy desarrollador con experiencia en la creación de sistemas web escalables, especialmente enfocado en soluciones SaaS para negocios.  
-Me gusta construir aplicaciones completas desde backend hasta frontend, cuidando la arquitectura y la experiencia de usuario.
 
 ---
 
 ## 🛠️ Tecnologías
 
-### 🚀 Frontend
-- React
-- Next.js
-- JavaScript
-- TypeScript
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 
-### ⚙️ Backend
-- NestJS
-- PHP
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
 
-### 🗄️ Bases de Datos
-- MySQL
-- MongoDB
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
 
----
-
-## 📌 Proyectos Destacados
-
-🔹 Sistema de Cotizaciones SaaS  
-Sistema multiempresa para gestión de cotizaciones con arquitectura escalable.
-
-🔹 Sistema de Órdenes de Compra con IA  
-Plataforma que permite comparar cotizaciones y procesar documentos automáticamente.
-
-🔹 API REST con NestJS  
-Backend estructurado con buenas prácticas y arquitectura modular.
-
----
-
-## 📫 Contacto
-
-📧 Email: efrainqn16@gmail.com 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
 
 ---
 
 ## ⚡ Actualmente
 
-- 🔥 Construyendo un SaaS para pequeños negocios  
-- 📚 Aprendiendo mejores prácticas en arquitectura con NestJS  
-- 🚀 Mejorando habilidades en React y Next.js  
-
----
-
-✨ Gracias por visitar mi perfil
+- 🔥 Desarrollando un SaaS  
+- 📚 Aprendiendo más de NestJS  
