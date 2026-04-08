@@ -1,16 +1,60 @@
-## Hi there 👋
+# 👋 Hola, soy Harold Quispe
 
-<!--
-**haroldqn/haroldqn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer  
+🚀 Enfocado en desarrollo de sistemas SaaS  
+📍 Perú  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mí
+Soy desarrollador con experiencia en la creación de sistemas web escalables, especialmente enfocado en soluciones SaaS para negocios.  
+Me gusta construir aplicaciones completas desde backend hasta frontend, cuidando la arquitectura y la experiencia de usuario.
+
+---
+
+## 🛠️ Tecnologías
+
+### 🚀 Frontend
+- React
+- Next.js
+- JavaScript
+- TypeScript
+
+### ⚙️ Backend
+- NestJS
+- PHP
+
+### 🗄️ Bases de Datos
+- MySQL
+- MongoDB
+
+---
+
+## 📌 Proyectos Destacados
+
+🔹 Sistema de Cotizaciones SaaS  
+Sistema multiempresa para gestión de cotizaciones con arquitectura escalable.
+
+🔹 Sistema de Órdenes de Compra con IA  
+Plataforma que permite comparar cotizaciones y procesar documentos automáticamente.
+
+🔹 API REST con NestJS  
+Backend estructurado con buenas prácticas y arquitectura modular.
+
+---
+
+## 📫 Contacto
+
+📧 Email: tuemail@gmail.com  
+
+---
+
+## ⚡ Actualmente
+
+- 🔥 Construyendo un SaaS para pequeños negocios  
+- 📚 Aprendiendo mejores prácticas en arquitectura con NestJS  
+- 🚀 Mejorando habilidades en React y Next.js  
+
+---
+
+✨ Gracias por visitar mi perfil
